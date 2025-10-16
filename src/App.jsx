@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import "./App.css";
 
 const App = () => {
   //Create a new state variable named team and set the initial state to an empty array [].
@@ -106,7 +107,7 @@ const App = () => {
 
   const handleAddFighter = (fighter) => {
     if (fighter.price > money) {
-      console.log("no enough money");
+      console.log("Not enough money");
       return;
     }
     setTeam((currentTeam) => [...currentTeam, fighter]);
